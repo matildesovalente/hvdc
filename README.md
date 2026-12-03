@@ -22,7 +22,7 @@ Then open http://localhost:8000.
 |---|---|
 | `index.html` | the article |
 | `hvdc.css` | styles |
-| `js/` | the interactive figures (three.js) |
+| `js/` | the interactive figures (three.js), and `ui.js` for the page chrome |
 | `vendor/` | three.js and its `Line2` addons, vendored |
 | `fonts/` | Sofia Sans and STIX Two Text, self-hosted |
 
